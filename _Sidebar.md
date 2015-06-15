@@ -1,1 +1,1 @@
-<https://alloy.baremetalnetworks.com/>
+<http://alloy.baremetalnetworks.com>
